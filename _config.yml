@@ -8,12 +8,12 @@ middle_name:
 last_name: Faltelli
 email: marco.faltelli@enea.it
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Marco Faltelli's personal homepage. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Marco Faltelli, Researcher at the ENEA High Performance Computing Lab. Research on HPC interconnects, networking, GPU and FPGA acceleration, and energy efficiency.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website  # add your own keywords or leave empty
+keywords: Marco Faltelli, ENEA, high performance computing, HPC interconnects, computer networking, GPU, FPGA, energy efficiency  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️  # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -300,7 +300,7 @@ badges: # Display different badges for your publications
 filtered_bibtex_keywords: [abbr, abstract, arxiv, bibtex_show, html, pdf, selected, supp, blog, code, poster, slides, website, preview, altmetric]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3  # leave blank to always show all authors
+max_author_limit: 9  # leave blank to always show all authors
 more_authors_animation_delay: 10  # more authors are revealed on click using animation; smaller delay means faster animation
 
 
